@@ -13,6 +13,10 @@
 <td width="150" align="center" valign="middle" height="150"><img src="screenshots/subscriptio.png" width="150"></td>
 <td><strong><a href="https://github.com/leif-hellgren1/Subscriptio">Subscriptio</a></strong>: tracks your subscriptions and negotiates retention discounts automatically, without ever cancelling.</td>
 </tr>
+<tr>
+<td width="150" align="center" valign="middle" height="150"><img src="screenshots/finance-agent.png" width="150"></td>
+<td><strong>Finance Agent</strong>: a personal finance dashboard that syncs bank and brokerage accounts, auto-builds a budget, and tracks spending in real time.</td>
+</tr>
 </table>
 
 Penguin and Moment are private for now, still being built.
