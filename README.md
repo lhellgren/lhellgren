@@ -1,7 +1,5 @@
 Building iOS apps and autonomous trading systems.
 
-[LinkedIn](https://www.linkedin.com/in/leif-hellgren-a1177216a/)
-
 ### Apps
 
 <table>
