@@ -1,22 +1,22 @@
-**Apps**
+Building iOS apps and autonomous trading systems.
+
+[LinkedIn](https://www.linkedin.com/in/leif-hellgren-a1177216a/)
+
+### Apps
 
 <table>
-<tr>
-<td width="150" align="center" valign="middle" height="150"><img src="screenshots/finance-agent.png" width="150"></td>
-<td><strong>Finance Agent</strong>: a personal finance dashboard that syncs bank and brokerage accounts, auto-builds a budget, and tracks spending in real time.</td>
-</tr>
-<tr>
-<td width="150" align="center" valign="middle" height="150"><img src="screenshots/penguin.png" width="150"></td>
-<td><strong>Penguin</strong>: an iOS app I'm building. Workout and macro tracking with an LLM coach built in.</td>
-</tr>
-<tr>
-<td width="150" align="center" valign="middle" height="150"><img src="screenshots/moment.png" width="150"></td>
-<td><strong>Moment</strong>: an iOS app and search engine for finding a GIF or movie clip by describing it instead of guessing the tags.</td>
-</tr>
-<tr>
-<td width="150" align="center" valign="middle" height="150"><img src="screenshots/subscriptio.png" width="150"></td>
-<td><strong><a href="https://github.com/leif-hellgren1/Subscriptio">Subscriptio</a></strong>: tracks your subscriptions and negotiates retention discounts automatically, without ever cancelling.</td>
-</tr>
+<tbody><tr>
+<td width="112" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/newport-dark.png"><img src="icons/newport.png" width="80" alt="Newport app icon"></picture></td>
+<td><strong>Newport</strong> · <a href="https://apps.apple.com/us/app/id6816687563">App Store</a><br>Personal finance for iPhone. It links to your bank accounts, sorts every transaction, and builds a budget from what you actually spend.<br><em>SwiftUI, TypeScript, Cloudflare Workers, Plaid</em></td>
+</tr></tbody>
+<tbody><tr>
+<td width="112" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/1dea-dark.png"><img src="icons/1dea.png" width="80" alt="1dea app icon"></picture></td>
+<td><strong>1dea</strong> · <a href="https://apps.apple.com/us/app/id6832030436">App Store</a><br>Voice notes and reminders for iPhone. Say what's on your mind, and it cleans up the wording and files each note in the right list.<br><em>SwiftUI, on-device speech recognition, Cloudflare Workers, Claude</em></td>
+</tr></tbody>
+<tbody><tr>
+<td width="112" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/penguin-dark.png"><img src="icons/penguin.png" width="80" alt="Penguin app icon"></picture></td>
+<td><strong>Penguin</strong> · In TestFlight<br>Workout and nutrition tracking in one app, with an AI coach that reads both logs and can adjust your plan.<br><em>JavaScript, Capacitor, Cloudflare Workers, Claude</em></td>
+</tr></tbody>
 </table>
 
-Penguin and Moment are private for now, still being built.
+The app repos are private. My public code is pinned below.
