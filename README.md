@@ -13,7 +13,7 @@ Building iOS apps and autonomous trading systems.
 </tr></tbody>
 <tbody><tr>
 <td width="112" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/lever-dark.png"><img src="icons/lever.png" width="80" alt="Lever app icon"></picture></td>
-<td><strong>Lever</strong> · In development<br>Gym and food tracker for iPhone. Log your sets, and get calories and protein from a photo or a quick description of your meal.<br><em>JavaScript, Capacitor, Cloudflare Workers, Claude</em></td>
+<td><strong>Lever</strong> · In development<br>Gym and food tracker for iPhone. Log your workouts, and snap a photo of a meal to get its calories and protein.<br><em>JavaScript, Capacitor, Cloudflare Workers, Claude</em></td>
 </tr></tbody>
 </table>
 
